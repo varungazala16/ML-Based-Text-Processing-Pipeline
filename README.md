@@ -23,14 +23,14 @@ A comprehensive text processing pipeline that uses traditional ML techniques (no
 ## Installation
 
 1. Clone the repository:
-git clone https://github.com/YOUR_USERNAME/ML_TASK_SCROLL.git
-cd ML_TASK_SCROLL2. Install dependencies:sh
-pip install -r requirements.txt3. The pipeline will automatically download required NLTK data on first run.
+
+pip install -r requirements.txt. 
+The pipeline will automatically download required NLTK data on first run.
 
 ## Usage
 
 ### Basic Usage
-thon
+then
 from text_processing_pipeline import TextProcessingPipeline
 
 # Create pipeline instance
